@@ -1,0 +1,244 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+  background: url("img/brgytsora.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.side-header {
+  width: 35%;
+  color: white;
+  padding: 20px;
+  z-index: 1;
+}
+
+.side-header .name {
+  font-size: 60px;
+  font-weight: 900;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.side-header .about {
+  text-align: justify;
+  font-size: 16px;
+  line-height: 1.8;
+  width: 600px;
+  padding: 30px;
+  border-radius: 8px;
+  background: rgba(240, 241, 245, 0.1);
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.wrapper {
+  width: 500px;
+  height: 600px;
+  padding: 30px;
+  border-radius: 8px;
+  background: rgba(113, 139, 227, 0.3);
+  color: white;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.wrapper h1 {
+  font-size: 50px;
+  text-align: center;
+}
+
+.wrapper h4 {
+  font-size: 25px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-box input {
+  width: 80%;
+  height: 45px;
+  border: none;
+  border-radius: 5px;
+  padding: 0 15px;
+  font-size: 16px;
+  text-align: left;
+}
+
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin: 10px auto;
+  font-size: 14px;
+}
+
+.remember-forgot a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.remember-forgot a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  width: 80%;
+  height: 45px;
+  background: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  color: #345ba8;
+  font-weight: 600;
+  cursor: pointer;
+  display: block;
+  margin: 20px auto;
+}
+
+.btn:hover {
+  background: #d6e0f5;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.register-link a {
+  color: #fff;
+  text-decoration: underline;
+}
+.register-link a:hover {
+color: #485bad;
+}
+
+@media (max-width: 1200px) {
+  body {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .side-header {
+    margin: 0;
+    width: 90%;
+    top: 0;
+    text-align: center;
+  }
+
+  .side-header .about {
+    width: 100%;
+  }
+
+  .wrapper {
+    width: 90%;
+    height: auto;
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .side-header .name {
+    font-size: 40px;
+  }
+
+  .side-header .about {
+    font-size: 14px;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+  }
+
+  .wrapper {
+    width: 100%;
+    padding: 20px;
+    margin: 20px 0;
+  }
+
+  .wrapper h1 {
+    font-size: 35px;
+  }
+
+  .wrapper h4 {
+    font-size: 18px;
+  }
+
+  .input-box input {
+    width: 90%;
+    height: 40px;
+    font-size: 15px;
+  }
+
+  .btn {
+    width: 90%;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .remember-forgot {
+    width: 90%;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .side-header .name {
+    font-size: 30px;
+  }
+
+  .side-header .about {
+    font-size: 13px;
+    padding: 15px;
+  }
+
+  .wrapper {
+    width: 100%;
+    height: auto;
+    padding: 15px;
+  }
+
+  .wrapper h1 {
+    font-size: 28px;
+  }
+
+  .wrapper h4 {
+    font-size: 16px;
+  }
+
+  .input-box input,
+  .btn,
+  .remember-forgot {
+    width: 100%;
+  }
+}
